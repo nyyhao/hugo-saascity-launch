@@ -1,0 +1,10 @@
+{{ define "main" }}
+<article class="section prose-page">
+  <div class="release-meta">
+    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+    {{ with .Params.version }}<span class="tag">{{ . }}</span>{{ end }}
+  </div>
+  <h1 class="page-title">{{ .Title }}</h1>
+  <div class="prose">{{ .Content }}</div>
+</article>
+{{ end }}

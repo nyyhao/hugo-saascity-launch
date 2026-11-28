@@ -1,0 +1,18 @@
+{{ define "main" }}
+<section class="section">
+  <h1 class="page-title">{{ .Title }}</h1>
+  {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+  <div class="timeline">
+    {{ range .Pages }}
+    <article class="release-item">
+      <div class="release-meta">
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
+        {{ with .Params.version }}<span class="tag">{{ . }}</span>{{ end }}
+      </div>
+      <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+      <p>{{ .Summary }}</p>
+    </article>
+    {{ end }}
+  </div>
+</section>
+{{ end }}

@@ -1,0 +1,12 @@
+name = "SaaSCity Launch"
+license = "MIT"
+licenselink = "https://github.com/nyyhao/hugo-saascity-launch/blob/main/LICENSE"
+description = "Minimalist, zero-JavaScript Hugo theme for SaaS product launch pages, release changelogs, SoftwareApplication JSON-LD, and AI-crawler-ready robots.txt."
+homepage = "https://github.com/nyyhao/hugo-saascity-launch"
+demosite = "https://saascity.io/free-tools"
+tags = ["minimal", "landing", "saas", "changelog", "seo", "responsive", "dark"]
+features = ["zero-js", "json-ld", "open-graph", "robots-txt", "changelog", "responsive"]
+
+[author]
+  name = "SaaSCity"
+  homepage = "https://saascity.io"

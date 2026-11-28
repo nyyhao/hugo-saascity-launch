@@ -1,0 +1,49 @@
+baseURL = "https://example.org/"
+languageCode = "en-us"
+title = "Acme Launch"
+theme = "hugo-saascity-launch"
+themesDir = "../.."
+enableRobotsTXT = true
+
+[menus]
+  [[menus.main]]
+    name = "Features"
+    url = "/#features"
+    weight = 1
+  [[menus.main]]
+    name = "Changelog"
+    url = "/changelog/"
+    weight = 2
+
+[params]
+  eyebrow = "Open Source Launch Theme · Zero JS"
+  headline = "Ship your SaaS launch page and changelog in 60 seconds."
+  description = "A fast, zero-JavaScript Hugo theme with built-in SoftwareApplication JSON-LD, Open Graph metadata, release notes, and AI-crawler-friendly robots.txt."
+  applicationCategory = "DeveloperApplication"
+  ctaLabel = "Read Docs"
+  ctaUrl = "/changelog/"
+  secondaryLabel = "Explore Features"
+  secondaryUrl = "/#features"
+
+  [[params.metrics]]
+    label = "JavaScript Bundle"
+    value = "0 KB"
+  [[params.metrics]]
+    label = "Lighthouse Score"
+    value = "100 / 100"
+  [[params.metrics]]
+    label = "SEO & Schema"
+    value = "Built-in"
+  [[params.metrics]]
+    label = "License"
+    value = "MIT"
+
+  [[params.features]]
+    title = "Structured Data Out of the Box"
+    body = "Emits valid SoftwareApplication JSON-LD, canonical links, and Open Graph tags automatically from hugo.toml."
+  [[params.features]]
+    title = "AI Crawler robots.txt"
+    body = "Includes an RFC 9309 robots.txt template explicitly configured for search engines and AI answer bots alongside your sitemap."
+  [[params.features]]
+    title = "Release Changelog Section"
+    body = "Publish dated, version-tagged product updates under content/changelog/ with automatic homepage summaries."
